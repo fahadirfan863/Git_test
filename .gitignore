@@ -1,0 +1,24 @@
+# Compiled files
+*.pyc
+__pycache__/
+*.exe
+*.class
+*.o
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
+
+# Screenshots and screen captures
+*.png
+*.jpg
+*.jpeg
+
+# IDE folders
+.vscode/
+.idea/
+
+
+# Exception
+!important.png
